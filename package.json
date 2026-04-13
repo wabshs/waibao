@@ -1,0 +1,22 @@
+{
+  "name": "waibao",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@quasar/vite-plugin": "^1.11.0",
+    "@vitejs/plugin-vue": "^6.0.5",
+    "sass-embedded": "^1.99.0",
+    "vite": "^7.1.9"
+  },
+  "dependencies": {
+    "@quasar/extras": "^1.18.0",
+    "quasar": "^2.19.3",
+    "vue": "^3.5.32"
+  }
+}
